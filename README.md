@@ -75,8 +75,8 @@ I am a **MERN Stack Developer** based in Karachi, focused on building complete w
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=aliashfaq-dev&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=aliashfaq-dev&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+<img src="https://github-readme-stats-fast.vercel.app/api?username=aliashfaq-dev&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aliashfaq-dev&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
 
 <br />
 

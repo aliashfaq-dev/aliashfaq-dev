@@ -1,127 +1,108 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C%20I%27m%20Ali%20Ashfaq;Frontend%20Developer;React.js%20Developer;Building%20Modern%20Web%20Experiences" alt="Typing SVG" />
-</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Frontend Developer | React.js | JavaScript | Firebase | REST APIs</strong>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,100:2F81F7&height=180&section=header&text=Ali%20Ashfaq&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=MERN%20Stack%20Developer%20%7C%20Karachi%2C%20Pakistan&descAlignY=56&descSize=18" width="100%" alt="Ali Ashfaq — MERN Stack Developer" />
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=760&lines=MERN+Stack+Developer;MongoDB+%7C+Express+%7C+React+%7C+Node.js;Next.js+%7C+TypeScript+%7C+REST+APIs;Building+products+that+solve+real+problems" alt="Typing animation" />
 
-## 👨‍💻 About Me
+<br />
 
-I'm a passionate **Frontend Developer** focused on building modern, responsive, and user-friendly web applications.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A2540?style=for-the-badge&logo=vercel&logoColor=white)](https://ali-ashfaq-portfolio-beta.vercel.app)
+[![Nytron Solutions](https://img.shields.io/badge/Nytron%20Solutions-Website-0A2540?style=for-the-badge&logo=vercel&logoColor=white)](https://nytron-solutions.vercel.app)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammedaliashfaq@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=aliashfaq-dev&style=for-the-badge&color=0A2540&label=Profile+Views)
 
-I enjoy turning ideas into real-world digital products using modern JavaScript technologies, reusable components, clean UI, and reliable API integrations.
-
-- 🚀 Building real-world web applications
-- ⚛️ Focused on React.js and modern frontend development
-- 🔥 Working with Firebase & Firestore
-- ☁️ Using Cloudinary for media management
-- 🔗 Integrating REST APIs with Axios
-- 🌱 Continuously learning and improving
-- 🤝 Open to internships, junior roles, freelance projects, and collaborations
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## About
 
-### 💻 Frontend
+I am a **MERN Stack Developer** based in Karachi, focused on building complete web products with MongoDB, Express, React and Node.js: data modelling in MongoDB, secure REST APIs with Express and Node.js, and fast, responsive frontends in React and Next.js with TypeScript.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" />
-</p>
-
-**React Router**
-
-### 🔥 Backend & Services
-
-<p>
-  <img src="https://skillicons.dev/icons?i=firebase" />
-</p>
-
-**Firestore • Cloudinary • Axios • REST APIs**
-
-### 🧰 Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+- **MERN Stack Developer** based in **Karachi, Pakistan**
+- Focused on **MERN stack product development** with MongoDB, Express, React and Node.js
+- Interested in **AI-assisted features** inside real products
+- **Open to freelance projects and contract work** — also open to internships and collaborations
 
 ---
 
-## 🚀 Featured Projects
+## Skills
 
-### 🌍 Triporaa
+**Frontend**
 
-**Full-Stack Tours & Travel Marketplace**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Responsive Design](https://img.shields.io/badge/Responsive%20Design-0A2540?style=for-the-badge&logo=css3&logoColor=white)
 
-A platform designed to make discovering, sharing, and booking travel experiences easier.
+**Backend & Database**
 
-**Features:**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-0A2540?style=for-the-badge&logo=fastapi&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT%20Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Authentication](https://img.shields.io/badge/Authentication-0A2540?style=for-the-badge&logo=auth0&logoColor=white)
 
-- 🔐 User authentication
-- 🧳 Travel listings
-- ❤️ Favorites
-- 📅 Trip bookings
-- 📩 Booking requests
-- 💬 Real-time chat
-- 📊 Dashboard & performance tracking
-- 💰 Listing and revenue management
-- ☁️ Cloud-based image management
+**Tools & Deployment**
 
-**Tech:** React.js • Firebase • Firestore • Cloudinary • Axios • REST APIs
-
----
-
-### 🛒 Amazon Replica
-
-A responsive e-commerce interface inspired by Amazon, built to practice modern frontend development, responsive layouts, and reusable UI components.
-
-**Tech:** React.js • JavaScript • HTML • CSS
-
----
-
-### 💼 Upwork Replica
-
-A freelance marketplace interface inspired by Upwork, created to practice modern UI development, responsive layouts, reusable components, and interactive frontend experiences.
-
-**Tech:** React.js • JavaScript • Tailwind CSS
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 
 ---
 
-### 💬 Facebook Replica
+## What I Build with the MERN Stack
 
-A responsive social-media interface inspired by Facebook, focused on modern layouts, reusable React components, and interactive user interfaces.
-
-**Tech:** React.js • JavaScript • HTML • CSS
-
----
-
-### 💼 LinkedIn Replica
-
-A professional networking interface inspired by LinkedIn, built to practice responsive design, component-based development, and modern frontend UI patterns.
-
-**Tech:** React.js • JavaScript • HTML • CSS
+- **Business websites** that turn visitors into customers
+- **Booking and appointment systems** for clinics, salons and services
+- **Dashboards and management tools** for teams and organisations
+- **E-commerce experiences** with product catalogues and ordering
+- **AI assistants** that answer customer questions inside your product
 
 ---
 
-## 🔥 GitHub Streak
+## GitHub Stats
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aliashfaq-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+<div align="center">
+
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=aliashfaq-dev&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=aliashfaq-dev&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=aliashfaq-dev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aliashfaq-dev&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+
+</div>
 
 ---
 
-## 🤝 Connect With Me
+## Contact
 
-📧 **Email:** [muhammedaliashfaq@gmail.com](mailto:muhammedaliashfaq@gmail.com)
+**MERN Stack Developer open to freelance projects and contract work.** Have a project in mind? Reach out:
 
-💻 **GitHub:** [github.com/aliashfaq-dev](https://github.com/aliashfaq-dev)
+- **Portfolio:** [ali-ashfaq-portfolio-beta.vercel.app](https://ali-ashfaq-portfolio-beta.vercel.app)
+- **Nytron Solutions:** [nytron-solutions.vercel.app](https://nytron-solutions.vercel.app)
+- **Email:** [muhammedaliashfaq@gmail.com](mailto:muhammedaliashfaq@gmail.com)
+- **Location:** Karachi, Pakistan
 
----
+<div align="center">
 
-<p align="center">
-  <strong>🚀 Always Learning • Always Building • Always Improving</strong>
-</p>
+**Building products that solve real problems.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:0A2540&height=110&section=footer" width="100%" alt="" />
+
+</div>
